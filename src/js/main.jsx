@@ -1,6 +1,6 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
-import Home from "./components/Home"; // ✅ Make sure this path is correct
+import Home from "./components/Home"; 
 import './components/style.css';
 
 
